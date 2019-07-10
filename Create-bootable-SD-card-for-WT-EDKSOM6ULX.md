@@ -12,7 +12,7 @@
    Download rootfs:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/ROOTFS/rootfs.tar.bz2`  
    Download script:  
-   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/SCRIPT/mk_sdcard_update_nand.sh` 
+   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/SCRIPTS/mk_sdcard_update_nand.sh` 
  
 
 
