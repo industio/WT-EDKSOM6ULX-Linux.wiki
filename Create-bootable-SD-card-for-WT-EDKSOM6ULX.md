@@ -38,7 +38,7 @@
 
 
 # 3.Boot from SD card  
-   Insert the SD card into the SD card slot (J12) and short the J2 before powering on.
+   Insert the SD card into the SD card slot (J15) and short the J2 before powering on.
    
  
 
