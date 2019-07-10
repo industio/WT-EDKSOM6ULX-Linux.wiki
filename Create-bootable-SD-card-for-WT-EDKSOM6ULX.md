@@ -6,13 +6,13 @@
    `mkdir do_sdcard_boot`  
    `cd do_sdcard_boot`  
    Download zImage,dtb and u-boot:  
-   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/IMAGE/sdcard-boot/evk-nand/zImage`  
-   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/IMAGE/sdcard-boot/evk-nand/imx6ull-14x14-evk.dtb`  
-   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/IMAGE/sdcard-boot/evk-nand/u-boot.imx`  
+   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/IMAGE/sdcard-boot/zImage`  
+   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/IMAGE/sdcard-boot/imx6ull-14x14-evk.dtb`  
+   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/IMAGE/sdcard-boot/u-boot.imx`  
    Download rootfs:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/ROOTFS/rootfs.tar.bz2`  
    Download script:  
-   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/SCRIPTS/mk_sdcard_update_nand.sh` 
+   `wget https://github.com/industio/WT_EDKSOM6ULX/raw/master/SCRIPT/mk_sdcard_update_nand.sh` 
  
 
 
