@@ -25,10 +25,8 @@
    `sudo umount /dev/sdb1 `  
    `sudo umount /dev/sdb2 `  
    Run the script:    
-   `sudo ./mk_sdcard_update_nand.sh  /dev/sdb   `  
+   `sudo bash ./mk_sdcard_update_nand.sh  /dev/sdb   `  
    Type y and press Enter , waiting for completion   
-   If “read: Illegal option -t” error occured, please run the following command and retry:   
-   `sudo bash ./mk_sdcard_update_nand.sh`   
 
   **Note:** 
   1. The SD card needs to use root privileges, and will delete all the contents of the SD card, so the device node      of   the SD card must not be mistaken!
